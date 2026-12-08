@@ -165,10 +165,10 @@ namespace MemoryAdress
 
         //////////////////////////////////////////////////////////////////
 
-        constexpr uint32_t FHEAT_0 = 0x000540;
-        constexpr uint32_t FHEAT_1 = 0x0005A0;
-        constexpr uint32_t FHEAT_2 = 0x000600;
-        constexpr uint32_t FHEAT_3 = 0x000660;
+        constexpr uint32_t FHEAT_0 = 0x000840;
+        constexpr uint32_t FHEAT_1 = 0x0008A0;
+        constexpr uint32_t FHEAT_2 = 0x000900;
+        constexpr uint32_t FHEAT_3 = 0x000960;
 
         static constexpr uint32_t FHEAT_ADDRESSES[4] =
             {
